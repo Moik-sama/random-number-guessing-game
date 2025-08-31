@@ -27,3 +27,4 @@ def play_game():
           break
       except ValueError:
         print("El valor que ingresaste es invalido, por favor ingresa un numero.")
+play_game()
