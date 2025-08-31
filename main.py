@@ -18,7 +18,7 @@ def play_game():
   print("Adivina el numero!")
   print(f"estoy pensando en un numero entre {RANDOM_RANGE[0]} y {RANDOM_RANGE[1]}.")
 
-    while True:
+  while True:
       try:
         user_guess = int(input("Ingresa tu numero: "))
         result = check_guess(user_guess, secret_number)
